@@ -23,3 +23,5 @@ Open `http://127.0.0.1:8000/docs` and try `POST /decisions` with `{"days_since_d
 Follow [the process and acceptance criteria](POLICY.md) into `app.py` and `test_policy.py`. Rule order encodes business priority. Damage takes precedence over the return window. A sealed item on day 30 changes owner at exactly $200. The browser calculator mirrors these four rules locally.
 
 The `docs/` directory contains the static case study with sample results. Use the Python entry point above to work with your own inputs.
+
+Denis Matskov · Data Scientist & AI Trainer · [Portfolio](https://den8er.github.io/Den8er/?lang=en)
