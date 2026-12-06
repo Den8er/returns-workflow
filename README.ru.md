@@ -4,7 +4,7 @@
 
 От правил магазина до исполняемой таблицы решений. Для каждой заявки определяются правило и ответственный отдел.
 
-[![Решения по возвратам](docs/preview.png)](https://den8er.github.io/returns-workflow/?lang=ru)
+[![Решения по возвратам](docs/preview-ru.png)](https://den8er.github.io/returns-workflow/?lang=ru)
 
 ## Запустить API решений
 
